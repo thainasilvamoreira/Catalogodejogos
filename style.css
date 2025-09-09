@@ -1,0 +1,60 @@
+body {
+    color:rgba(0, 0, 0, 0.959);
+    background-color: rgb(236, 236, 236);
+    margin: 0px;
+font-family: "chakra peetch" , sans-serif
+}
+
+header{
+    border: solid 2px rgb(0, 0, 0);
+    padding: 20px;
+    font-size: 32px;
+    color:rgb(0, 0, 0);
+}
+
+.chamada{
+    background: rgb(3, 46, 17);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.chamada-texto {
+     margin-right: 5%;
+}
+
+h1{ 
+  margin-right: 40%;
+}
+
+p{
+    font-size: 25px;
+}
+
+.categoria-vieos{
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+.categoria{
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria-vieos img{
+    opacity: 0.5;
+    height:200px;
+}
+
+.categoria-vieos img:hover{
+    opacity: 1.0;
+    border: 3px solid rgb(3, 46, 17);
+}
+
+.categoria h2{
+    color: aliceblue;
+    font-size: 50px;
+}
